@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BrightPath Consulting — Services</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body id="top">
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">
+        <div class="logo">BP</div>
+        <span>BrightPath</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a class="cta" href="contact.html">Get Started</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container section">
+      <div class="section-header">
+        <h2>Our Services</h2>
+        <p>Support in three key areas of your business.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="card">
+          <h3>Strategy & Roadmapping</h3>
+          <p>
+            Plan the next 3–12 months with realistic milestones and
+            measurable goals.
+          </p>
+          <ul>
+            <li>Business & product roadmaps</li>
+            <li>Goal-setting workshops</li>
+            <li>Quarterly review sessions</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Process & Operations</h3>
+          <p>
+            Clean up messy workflows and reduce repetitive manual work.
+          </p>
+          <ul>
+            <li>Process mapping & documentation</li>
+            <li>Tool selection and setup</li>
+            <li>Team onboarding guides</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Mentorship & Coaching</h3>
+          <p>
+            Support for founders and team leads who are learning
+            as they grow.
+          </p>
+          <ul>
+            <li>1:1 mentoring sessions</li>
+            <li>Feedback on decisions</li>
+            <li>Practical templates & checklists</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section>
+        <h3>BrightPath Consulting</h3>
+        <p>Clear strategy. Practical execution.</p>
+      </section>
+
+      <section aria-label="Footer contact">
+        <h3>Contact</h3>
+        <address>
+          <p>
+            Bengaluru, India<br />
+            Phone: <a href="tel:+911234567890">+91 12345 67890</a><br />
+            Email: <a href="mailto:hello@brightpath.dev">hello@brightpath.dev</a>
+          </p>
+        </address>
+      </section>
+
+      <section>
+        <h3>Follow Us</h3>
+        <div class="social">
+          <a href="#" aria-label="Twitter">Twitter</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" aria-label="GitHub">GitHub</a>
+        </div>
+      </section>
+    </div>
+
+    <div class="footer-bottom">
+      © <span id="year-services"></span> BrightPath Consulting
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year-services").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
